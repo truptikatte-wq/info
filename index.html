@@ -279,8 +279,7 @@ const ip=[
  {k:'UK registered design',t:'AI Powered Smart Glasses with an Integrated Camera and Built-in Speakers',d:[['Design no.','6468601'],['Registered','29 Aug 2025'],['Granted','09 Sep 2025'],['Class','16-06, Optical articles (Locarno v15)']]},
  {k:'UK registered design',t:'Wearable Patient Health Tracking Device with Internet Connectivity',d:[['Design no.','6446934'],['Registered','24 May 2025'],['Granted','05 Jun 2025'],['Class','24, Medical and laboratory equipment']]},
  {k:'Indian design (Designs Act, 2000)',t:'AI and Image Processing Based Seedling Planting Machine',d:[['Design no.','411546-001'],['Date','25 Mar 2024']]},
- {k:'Copyright, Canadian IP Office',t:'Secure UPI Guard: UPI Transaction Protection Platform',d:[['Registration','1246405'],['Category','Literary']]},
- {k:'Copyright, India',t:'Intelligent Crop Analysis Framework by using Multi-Modal and Interpretable AI',d:[['Diary no.','LD-10925/2026-CO'],['Class','Literary / Dramatic'],['Status','Under scrutiny']]}
+ {k:'Copyright, Canadian IP Office',t:'Secure UPI Guard: UPI Transaction Protection Platform',d:[['Registration','1246405'],['Category','Literary']]}
 ];
 document.getElementById('ipc').innerHTML=ip.map(x=>`<div class="card"><div class="k">${esc(x.k)}</div><h3>${esc(x.t)}</h3><dl>${x.d.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div>`).join('');
 

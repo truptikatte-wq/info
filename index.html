@@ -194,37 +194,39 @@ ol.pubs .v{color:var(--mute);font-size:15px;font-style:italic}
 
 <style>
 #service{background:var(--pale)}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);align-items:start}
 .list{margin:0;padding-left:20px}
 .list li{padding:5px 0}
 details{border-top:1px solid var(--line);padding:14px 0}
 summary{cursor:pointer;font:600 17px "Source Serif 4",serif;min-height:32px;list-style-position:outside}
 summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
-.mem{display:grid;gap:10px}
-.mem div{padding:14px 18px;background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:0 8px 8px 0}
-.mem b{display:block;font:600 17px/1.3 "Source Serif 4",serif}
+.memrow{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mem div{padding:18px 20px;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:8px}
+.mem b{display:block;font:600 19px/1.3 "Source Serif 4",serif;margin-bottom:6px}
 .mem span{font-size:14.5px;color:var(--mute)}
-@media(max-width:1000px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.three{grid-template-columns:1fr}}
+@media(max-width:760px){.mem{grid-template-columns:1fr}}
 </style>
-<section id="service" class="band"><div class="wrap three">
-  <div>
-    <h2>Academic service</h2>
-    <ul class="list">
-      <li><b>Reviewer</b>, 8th IEEE Pune Section International Conference (IEEE PUNECON 2025), 12&ndash;15 December 2025, organised by SPPU and IEEE Pune Section.</li>
-      <li><b>Reviewer</b>, International Conference on Emerging Technologies and Future Innovations (ETFI-2026), 12&ndash;14 February 2026, DES Pune University.</li>
-      <li><b>Discussion forum moderator</b>, IITBombayX MOOC SKARC101Ax: 3D Modeling from Architectural Drawings, July&ndash;August 2018 (letter of appreciation).</li>
-      <li><b>Paper setter</b>, SPPU: ME DMV (Sem-I 2024) and SE (ECE) SDAV (Sem-I 2025&ndash;26).</li>
-      <li><b>Organising committee member</b>, AICTE-sponsored STTP on Information Security and Digital Forensics, AIT Pune, December 2020.</li>
-    </ul>
+<section id="service" class="band"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>Academic service</h2>
+      <ul class="list">
+        <li><b>Reviewer</b>, 8th IEEE Pune Section International Conference (IEEE PUNECON 2025), 12&ndash;15 December 2025, organised by SPPU and IEEE Pune Section.</li>
+        <li><b>Reviewer</b>, International Conference on Emerging Technologies and Future Innovations (ETFI-2026), 12&ndash;14 February 2026, DES Pune University.</li>
+        <li><b>Discussion forum moderator</b>, IITBombayX MOOC SKARC101Ax: 3D Modeling from Architectural Drawings, July&ndash;August 2018 (letter of appreciation).</li>
+        <li><b>Paper setter</b>, SPPU: ME DMV (Sem-I 2024) and SE (ECE) SDAV (Sem-I 2025&ndash;26).</li>
+        <li><b>Organising committee member</b>, AICTE-sponsored STTP on Information Security and Digital Forensics, AIT Pune, December 2020.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Administrative roles</h2>
+      <details open><summary>At PREC, Loni (2025 &ndash; present)</summary><ul class="list" id="adm1"></ul></details>
+      <details><summary>At AIT, Pune (2016 &ndash; 2025)</summary><ul class="list" id="adm2"></ul></details>
+    </div>
   </div>
-  <div>
-    <h2>Administrative roles</h2>
-    <details open><summary>At PREC, Loni (2025 &ndash; present)</summary><ul class="list" id="adm1"></ul></details>
-    <details><summary>At AIT, Pune (2016 &ndash; 2025)</summary><ul class="list" id="adm2"></ul></details>
-  </div>
-  <div>
-    <h2 id="memberships">Professional memberships</h2>
+
+  <div class="memrow" id="memberships">
+    <h2>Professional memberships</h2>
     <div class="mem">
       <div><b>IEEE Computer Society</b><span>Technical Community on Pattern Analysis and Machine Intelligence (TCPAMI)</span></div>
       <div><b>IEEE SIGHT</b><span>Special Interest Group on Humanitarian Technology</span></div>
